@@ -1,5 +1,5 @@
 // 離線快取：頁面走「先網路、失敗用快取」，照片／地圖／字型走「先快取、沒有再下載並存起來」。
-const SHELL = "j47-02-shell-6bc7d4f7bc";
+const SHELL = "j47-02-shell-f531448667";
 const MEDIA = "j47-02-media";
 const LIVE = /(^|\.)(jma\.go\.jp|open-meteo\.com)$/;
 const SHELL_FILES = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/apple-touch-icon.png"];
